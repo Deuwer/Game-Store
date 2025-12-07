@@ -9,6 +9,7 @@ import pt.iade.ei.gamestore.ui.theme.GameStoreTheme
 import pt.iade.ei.gamestore.ui.view.GameDetailScreen
 
 class GameActivity : ComponentActivity() {
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
