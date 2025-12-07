@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Game Store</string>
+    <string name="title_activity_game_items">GameItemsActivity</string>
+    <string name="title_activity_game">GameActivity</string>
+</resources>
